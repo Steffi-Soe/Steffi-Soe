@@ -1,5 +1,5 @@
 <a href="https://steffi-soe.pages.dev/">
-  <img src="https://steffi-soe.pages.dev/profile/terminal.svg" width="100%" alt="steffi@jakarta: data scientist in Jakarta, Indonesia. Focus: on-premise RAG, OCR, forecasting." />
+  <img src="https://steffi-soe.pages.dev/profile/terminal.svg" width="100%" alt="steffi@jakarta: data scientist in Jakarta, Indonesia. Focus: on-premise RAG, OCR, quoting, forecasting." />
 </a>
 
 ## Case studies
@@ -8,11 +8,11 @@
   <img src="https://steffi-soe.pages.dev/profile/work.svg" width="100%" alt="Six case studies and their measured results" />
 </a>
 
-[knowledge-assistant](https://steffi-soe.pages.dev/work/knowledge-assistant.html) · [ocr-suite](https://steffi-soe.pages.dev/work/ocr-suite.html) · [cariproduk](https://steffi-soe.pages.dev/work/cariproduk.html) · [budgetary-quotes](https://steffi-soe.pages.dev/work/budgetary-quotes.html) · [forecasting](https://steffi-soe.pages.dev/work/forecasting.html) · [sales-intelligence](https://steffi-soe.pages.dev/work/sales-intelligence.html)
+[budgetary-quotes](https://steffi-soe.pages.dev/work/budgetary-quotes.html) · [knowledge-assistant](https://steffi-soe.pages.dev/work/knowledge-assistant.html) · [sales-intelligence](https://steffi-soe.pages.dev/work/sales-intelligence.html) · [ocr-suite](https://steffi-soe.pages.dev/work/ocr-suite.html) · [cariproduk](https://steffi-soe.pages.dev/work/cariproduk.html) · [forecasting](https://steffi-soe.pages.dev/work/forecasting.html)
 
 ## Results
 
-<img src="https://steffi-soe.pages.dev/profile/results.svg" width="100%" alt="Results as passing tests: the assistant cites the right document for 85.7% of 88 bilingual questions; 96% of planted made-up figures caught across 118 tested answers; ID-card check-in in about 5 seconds instead of 159 by hand, saving about 20 working days of guards' time a year; product matching 90 to 97.6% accurate; catalog sizes match the ERP for 99% of 19,798 items; 1 silent error in 667 unseen quote lines; 98% of hand-audited sales checks correct; forecasts with 47% less error than a seasonal-naive baseline across 10,948 products" />
+<img src="https://steffi-soe.pages.dev/profile/results.svg" width="100%" alt="Results as passing tests: the assistant cites the right document for about 86% of 88 bilingual questions; 96% of planted made-up figures caught across 118 tested answers; ID-card check-in in about 5 seconds instead of 159 by hand, saving about 20 working days of guards' time a year; product matching 90 to 97.6% accurate; catalog sizes match the ERP for 99% of 19,798 items; 1 silent error in 667 unseen quote lines; 98% of hand-audited sales checks correct; forecasts with 47% less error than a seasonal-naive baseline across 10,948 products" />
 
 ## Skills
 

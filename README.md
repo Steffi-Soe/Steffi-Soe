@@ -35,9 +35,9 @@ now: the Knowledge Assistant runs on an on-site GPU server (since December 2026)
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Steffi-Soe/portofolio/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Steffi-Soe/portofolio/output/snake.svg" />
-  <img alt="My contribution graph, with a snake eating through it" src="https://raw.githubusercontent.com/Steffi-Soe/portofolio/output/snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Steffi-Soe/Steffi-Soe/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Steffi-Soe/Steffi-Soe/output/snake.svg" />
+  <img alt="My contribution graph, with a snake eating through it" src="https://raw.githubusercontent.com/Steffi-Soe/Steffi-Soe/output/snake.svg" />
 </picture>
 
 ---
